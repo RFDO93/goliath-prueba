@@ -1,0 +1,9 @@
+apiVersion: v1
+data:
+  API_URL: http://backend-goliath.test.interno.forus-sistemas.com/backend-goliath/api
+  NEXTAUTH_URL: https://goliath.test.interno.forus-sistemas.com
+  SECRET_JWT: secret
+kind: ConfigMap
+metadata:
+  name: goliath-frontend
+  namespace: goliath

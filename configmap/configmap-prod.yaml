@@ -1,0 +1,7 @@
+apiVersion: v1
+data:
+  API_URL: http://backend-goliath.prod.interno.forus-sistemas.com/backend-goliath/api
+kind: ConfigMap
+metadata:
+  name: goliath-frontend
+  namespace: goliath

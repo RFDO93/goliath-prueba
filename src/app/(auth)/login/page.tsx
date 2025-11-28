@@ -1,0 +1,25 @@
+import Image from "next/image";
+
+import LoginForm from "@modules/auth/login/components/login-form";
+import Placeholder from "@modules/auth/login/components/placeholder";
+
+import LogoGoliath from "@shared/assets/imgs/logo.png";
+import LoginView from "@modules/auth/login/components/login-view";
+
+function LoginPage() {
+  return (
+    <div className="bg-muted flex min-h-svh flex-col items-center justify-center p-6 md:p-10 relative">
+      <div className=" w-28 px-2 py-1 rounded-lg bg-transparent dark:bg-slate-100 z-10 left-6 top-6 absolute">
+        <Image src={LogoGoliath} alt="Logo Goliath" width={150} height={50} />
+      </div>
+      <Placeholder className=" absolute z-0 top-0 left-0 w-screen h-screen" />
+      <div className="w-full max-w-sm md:max-w-4xl z-10 relative">
+        <LoginView>
+          <LoginForm />
+        </LoginView>
+      </div>
+    </div>
+  );
+}
+
+export default LoginPage;
